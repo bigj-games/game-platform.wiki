@@ -5,3 +5,7 @@
 Восстановление локальной базы (должна быть пустая)
 
 `pg_restore -U postgres -c -O -d bigj -v latest.dump`
+
+Ссылка на дамп базы
+
+https://s3.amazonaws.com/game-platform/bigj.dump
